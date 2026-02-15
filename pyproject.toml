@@ -1,0 +1,11 @@
+[project]
+name = "pydantic-ai-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "asyncpg>=0.31.0",
+    "logfire[asyncpg]>=4.24.0",
+    "pydantic-ai>=1.59.0",
+]
